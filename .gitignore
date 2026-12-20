@@ -1,0 +1,15 @@
+.DS_Store
+*.p12
+*.mobileprovision
+*.jks
+*.keystore
+*.key
+*.dpapi
+.env*
+*.sqlite*
+node_modules/
+xcuserdata/
+DerivedData/
+bin/
+obj/
+build/
