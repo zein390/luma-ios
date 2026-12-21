@@ -2,7 +2,7 @@ import SwiftUI
 import WebKit
 
 @main
-struct LumaApp: App {
+struct SoveliqApp: App {
     var body: some Scene {
         WindowGroup {
             Messenger().ignoresSafeArea(.container, edges: .bottom)
@@ -83,7 +83,7 @@ final class ChatController: UIViewController, WKNavigationDelegate, WKUIDelegate
     func webViewWebContentProcessDidTerminate(_ webView: WKWebView) { start() }
     func webView(_ webView: WKWebView, runJavaScriptConfirmPanelWithMessage message: String,
                  initiatedByFrame frame: WKFrameInfo, completionHandler: @escaping (Bool) -> Void) {
-        let prompt = UIAlertController(title: "Luma", message: message, preferredStyle: .alert)
+        let prompt = UIAlertController(title: "Soveliq", message: message, preferredStyle: .alert)
         prompt.addAction(UIAlertAction(title: "Отмена", style: .cancel) { _ in completionHandler(false) })
         prompt.addAction(UIAlertAction(title: "Продолжить", style: .default) { _ in completionHandler(true) })
         present(prompt, animated: true)
